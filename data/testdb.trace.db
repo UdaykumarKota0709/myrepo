@@ -1,0 +1,42 @@
+2025-08-02 21:11:16.387779+05:30 jdbc[55]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-02 22:05:53.494988+05:30 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-02 22:30:15.607558+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-02 22:41:32.613286+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-02 22:41:35.521207+05:30 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-02 22:49:42.307195+05:30 jdbc[24]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-03 12:05:10.561828+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-03 12:05:13.130552+05:30 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-04 12:15:13.990307+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-04 12:15:16.602693+05:30 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-04 12:41:51.112146+05:30 jdbc[17]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_CUSTOMER" already exists; SQL statement:
+create global temporary table HTE_customer(id integer, rn_ integer not null, customer_id bigint, account_number varchar(255), balance varchar(255), credit_card_number varchar(255), email varchar(255), name varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-08-05 10:06:49.471925+05:30 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "DELETE customer [*]FROM CUSTOMER customer WHERE customer.MOBILE_NUMBER = '5648'"; SQL statement:
+DELETE customer FROM CUSTOMER customer WHERE customer.MOBILE_NUMBER = '5648' [42000-232]
+2025-08-05 10:07:31.510070+05:30 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "DELETE customer [*]FROM CUSTOMER customer WHERE MOBILE_NUMBER =  '5648'"; SQL statement:
+DELETE customer FROM CUSTOMER customer WHERE MOBILE_NUMBER =  '5648' [42000-232]
+2025-08-05 10:07:32.527942+05:30 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "DELETE customer [*]FROM CUSTOMER customer WHERE MOBILE_NUMBER =  '5648'"; SQL statement:
+DELETE customer FROM CUSTOMER customer WHERE MOBILE_NUMBER =  '5648' [42000-232]
